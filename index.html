@@ -122,7 +122,7 @@ nav a:hover{background-size:100% 1px}
 .btn{transition:background .25s,color .25s,border-color .25s}
 .btn:not(.f):hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn.f:hover{background:var(--rose);border-color:var(--rose)}
-</style>
+#hv::-webkit-media-controls,#hv::-webkit-media-controls-start-playback-button,#hv::-webkit-media-controls-overlay-play-button,#hv::-webkit-media-controls-panel{display:none!important;-webkit-appearance:none;opacity:0}#hv{pointer-events:none}</style>
 </head>
 <body>
 <div style="background:#2b2421;color:#f3ece7;font:400 12px/1.4 Jost,Arial,sans-serif;letter-spacing:.06em;text-align:center;padding:7px 12px">Konzept-Entwurf von Lin Maasfeh für JE MILIYA · keine offizielle Website</div>
@@ -632,7 +632,13 @@ ga.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='Ar
 document.getElementById('fm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent=T[L].sent||T.de.sent});
 const v=document.getElementById('hv');
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!rm){const mob=matchMedia('(max-aspect-ratio: 4/5)').matches;v.src=mob?'hero_mobile.mp4':'hero_1080.mp4';if(mob)v.poster='img/poster_m.jpg';v.play&&v.play().catch(()=>{})}else{v.remove()}
+if(!rm){const mob=matchMedia('(max-aspect-ratio: 4/5)').matches;v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('webkit-playsinline','');if(mob)v.poster='img/poster_m.jpg';v.src=mob?'hero_mobile.mp4':'hero_1080.mp4';
+ const tryPlay=()=>{if(!v.paused)return;const p=v.play&&v.play();p&&p.catch&&p.catch(()=>{})};
+ tryPlay();v.addEventListener('loadeddata',tryPlay);v.addEventListener('canplay',tryPlay);
+ const kick=()=>{tryPlay();if(!v.paused)['touchstart','touchend','click','scroll','keydown'].forEach(e=>removeEventListener(e,kick))};
+ ['touchstart','touchend','click','scroll','keydown'].forEach(e=>addEventListener(e,kick,{passive:true}));
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)tryPlay()});
+ v.addEventListener('pause',()=>setTimeout(tryPlay,300))}else{v.remove()}
 
 const BQ={
 en:["","How did you meet?","Where are your roots?","How did the proposal happen?","How did you find your dream dress, and how was the fitting?","Which dress style did you choose?","Accessories, hair and make-up","How did you feel in your dress on the big day?","Location and theme of the wedding","Which traditions did you include?","What do these traditions mean to you?","Any funny stories from the wedding?","Were your expectations met or even exceeded?","Your tip for other JE MILIYA brides"],
