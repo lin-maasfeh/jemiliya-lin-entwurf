@@ -31,6 +31,81 @@ section{padding:clamp(56px,9vw,110px) 0}
 html{scroll-padding-top:80px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style>
+/* live sketch */
+.studio{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.sk{margin:0;background:var(--bg);padding:18px 18px 12px;position:sticky;top:96px;text-align:center}
+.sk svg{width:100%;height:auto;max-height:62vh;display:block;margin:0 auto;animation:skf .45s ease}
+@keyframes skf{from{opacity:.4}}
+.sk figcaption{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);padding-top:8px}
+@media(max-width:820px){.studio{grid-template-columns:1fr;gap:18px}.sk{top:64px;z-index:2;padding:10px;box-shadow:0 10px 18px -16px rgba(43,36,33,.5)}.sk svg{max-height:34vh}.sk figcaption{display:none}}
+/* style quiz */
+.qz{background:var(--deep);color:#f3ece7}
+.qz .ey{color:#d9b3a8}.qz h2{color:#fbf8f6}
+.qz .ld{color:#cdbfb7;max-width:46ch}
+.qh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;align-items:end}
+.qs{margin-top:clamp(30px,5vw,54px)}
+.qst{border-top:1px solid rgba(243,236,231,.2);padding-top:clamp(26px,4vw,40px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.qst small{color:#bfb0a8;letter-spacing:.06em}
+.qz .btn.f{background:#fbf8f6;color:var(--ink);border-color:#fbf8f6}
+.qz .btn{transition:background .25s,color .25s}
+.qz .btn:not(.f):hover{background:#fbf8f6;color:var(--ink)}
+.qp{height:1px;background:rgba(243,236,231,.2);margin-bottom:30px;position:relative}
+.qp i{position:absolute;inset-block:0;inset-inline-start:0;background:#d9b3a8;transition:width .5s ease;height:1px}
+.qg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);animation:qin .5s ease}
+@keyframes qin{from{opacity:0;transform:translateY(10px)}}
+.qn{font:italic 400 clamp(56px,8vw,96px)/.9 "Cormorant Garamond",serif;color:#d9b3a8;font-variant-numeric:lining-nums}
+.qn small{font:400 14px Jost,sans-serif;font-style:normal;color:#bfb0a8;letter-spacing:.12em;margin-inline-start:10px}
+.qg h3{font:400 clamp(28px,3.4vw,40px)/1.15 "Cormorant Garamond",serif;margin:18px 0 0;color:#fbf8f6}
+.qa button{display:flex;align-items:baseline;gap:18px;width:100%;background:none;border:0;border-top:1px solid rgba(243,236,231,.18);color:#f3ece7;padding:18px 0;text-align:start;font:400 clamp(21px,2.3vw,27px)/1.25 "Cormorant Garamond",serif;cursor:pointer;transition:color .25s,padding .35s ease}
+.qa button:last-child{border-bottom:1px solid rgba(243,236,231,.18)}
+.qa button b{font:500 12px Jost,sans-serif;letter-spacing:.18em;color:#bfb0a8;min-width:22px}
+.qa button:hover,.qa button:focus-visible{color:#d9b3a8;padding-inline-start:12px;outline:none}
+.qa button[aria-pressed=true]{color:#d9b3a8}
+.qb{margin-top:22px;background:none;border:0;color:#bfb0a8;font:500 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:8px 0}
+.qb:hover{color:#fbf8f6}
+.qr{display:grid;grid-template-columns:minmax(200px,280px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;animation:qin .6s ease}
+.qr .sk{position:static;padding:14px}
+.qr .sk svg{max-height:56vh}
+.qr h3{font:400 clamp(34px,4.4vw,52px)/1.05 "Cormorant Garamond",serif;margin:6px 0 14px;color:#fbf8f6}
+.qr .dr{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#d9b3a8;margin:0}
+.qr .ds{color:#e5d9d2;font-size:17px;max-width:58ch;margin:0 0 6px}
+.qr .sp{color:#cdbfb7;margin:0 0 22px;font-size:15px}
+.qk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;border-top:1px solid rgba(243,236,231,.2);padding-top:20px}
+.qk h4{margin:0 0 10px;font:500 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bfb0a8}
+.qk ul{margin:0;padding:0;list-style:none}.qk li{padding:3px 0;color:#f3ece7}.qk li::before{content:"— ";color:#d9b3a8}
+.sw{display:flex;align-items:center;gap:12px}.sw i{width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,236,231,.4)}
+.qc{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.qph{margin-top:clamp(34px,5vw,56px)}
+.qph h4{margin:0 0 14px;font:500 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bfb0a8}
+.qph>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.qph button{background:none;border:0;padding:0;color:inherit;text-align:start;cursor:pointer;font:inherit}
+.qph .im{aspect-ratio:3/4;overflow:hidden}.qph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.qph button:hover img{transform:scale(1.04)}
+.qph span{display:block;padding-top:8px;font:400 19px "Cormorant Garamond",serif}
+@media(max-width:820px){.qg,.qr{grid-template-columns:1fr}.qr .sk{max-width:260px}.qk{grid-template-columns:1fr}.qph>div{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.qph span{font-size:15px}}
+/* lightbox */
+.lx{position:fixed;inset:0;z-index:70;background:rgba(24,19,17,.96);display:none;align-items:center;justify-content:center;color:#f3ece7}
+.lx.o{display:flex}
+.lx img{max-width:min(92vw,1100px);max-height:84vh;object-fit:contain;animation:skf .35s ease;user-select:none}
+.lx button{position:absolute;background:none;border:1px solid rgba(243,236,231,.35);color:#f3ece7;width:48px;height:48px;font:300 24px/1 Jost,sans-serif;cursor:pointer;transition:background .25s}
+.lx button:hover{background:rgba(243,236,231,.12)}
+.lx .x{top:18px;inset-inline-end:18px}.lx .pv{inset-inline-start:18px;top:50%;margin-top:-24px}.lx .nx{inset-inline-end:18px;top:50%;margin-top:-24px}
+[dir=rtl] .lx .pv,[dir=rtl] .lx .nx{transform:scaleX(-1)}
+.lx p{position:absolute;bottom:14px;left:0;right:0;text-align:center;margin:0;font-size:13px;letter-spacing:.14em;color:#cdbfb7}
+@media(max-width:820px){.lx .pv,.lx .nx{top:auto;bottom:44px;margin:0}}
+.gal img,.dg img{cursor:zoom-in}
+.gal figure{overflow:hidden}.gal img{transition:transform 1.2s ease}.gal figure:hover img{transform:scale(1.03)}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.qg,.qr,.sk svg,.lx img{animation:none}}
+nav a{background:linear-gradient(currentColor,currentColor) no-repeat 0 100%/0 1px;transition:background-size .35s ease,color .25s}
+nav a:hover{background-size:100% 1px}
+.btn{transition:background .25s,color .25s,border-color .25s}
+.btn:not(.f):hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.f:hover{background:var(--rose);border-color:var(--rose)}
+</style>
 </head>
 <body>
 <div style="background:#2b2421;color:#f3ece7;font:400 12px/1.4 Jost,Arial,sans-serif;letter-spacing:.06em;text-align:center;padding:7px 12px">Konzept-Entwurf von Lin Maasfeh für JE MILIYA · keine offizielle Website</div>
@@ -71,7 +146,7 @@ nav a:hover{color:var(--rose)}
   <a class="logo" href="#top" aria-label="JE MILIYA"><img src="img/logo.png" alt="JE MILIYA"></a>
   <button class="menu" id="mb" aria-label="Menü" aria-expanded="false">☰</button>
   <nav id="nv">
-    <a href="#kollektion" data-i="eyK">Kollektion</a><a href="#konzept" data-i="n2">Dein Kleid</a><a href="#brides">Brides</a><a href="#preise" data-i="n3">Preise</a><a href="#bewertungen" data-i="n4">Bewertungen</a><a href="#standorte" data-i="n5">Standorte</a><a href="#kontakt" data-i="n7">Kontakt</a>
+    <a href="#kollektion" data-i="eyK">Kollektion</a><a href="#stiltest" data-i="nQ">Stil-Test</a><a href="#konzept" data-i="n2">Dein Kleid</a><a href="#brides">Brides</a><a href="#preise" data-i="n3">Preise</a><a href="#bewertungen" data-i="n4">Bewertungen</a><a href="#standorte" data-i="n5">Standorte</a><a href="#kontakt" data-i="n7">Kontakt</a>
   </nav>
   <div class="lg" id="lg"><button id="lgb" aria-haspopup="true" aria-expanded="false" aria-label="Sprache / Language">DE</button>
     <div class="lang" role="menu">
@@ -174,6 +249,10 @@ nav a:hover{color:var(--rose)}
 .sum p{margin:0;font-size:19px}
 @media(max-width:820px){.steps,.opt{grid-template-columns:1fr}}
 </style>
+<section id="stiltest" class="qz"><div class="w">
+  <div class="qh"><div><p class="ey" id="qey"></p><h2 id="qt"></h2></div><p class="ld" id="qpp"></p></div>
+  <div class="qs" id="qs" aria-live="polite"></div>
+</div></section>
 <section id="konzept" class="cfg"><div class="w">
   <p class="ey" data-i="ey2">In drei Schritten</p><h2 data-i="k_t">Gestalte Dein Traumkleid</h2>
   <div class="steps">
@@ -181,7 +260,7 @@ nav a:hover{color:var(--rose)}
     <div><b>2</b><h3 data-i="k2">Personalisieren</h3><p data-i="k2p">Ausschnitt, Ärmel und Farbe wählen und Dein Kleid einzigartig machen.</p></div>
     <div><b>3</b><h3 data-i="k3">Anprobe</h3><p data-i="k3p">Dein Kleid geht in Produktion. Ist es da, vereinbaren wir die Anprobe.</p></div>
   </div>
-  <div class="opt" id="opt"></div>
+  <div class="studio"><figure class="sk" id="sk" aria-live="polite"></figure><div class="opt" id="opt"></div></div>
   <div class="sum"><p><span data-i="mine">Dein Entwurf:</span> <b id="sel"></b></p><a class="btn f" id="cfgb" href="https://tidycal.com/jemiliya-haute-couture" data-i="k_b">Mit diesem Entwurf Termin buchen</a></div>
 </div></section>
 
@@ -267,6 +346,7 @@ nav a:hover{color:var(--rose)}
   <div class="tb"><div class="w"><strong>JE MILIYA BRIDES</strong><button id="blc" data-i="b_x">Schließen</button></div></div>
   <div class="w in"><p class="ld" style="color:var(--mute);max-width:62ch;margin:0 0 20px" data-i="b_p">17 echte Bräute erzählen: wie sie ihr Kleid gefunden haben, von ihren Wurzeln, ihren Traditionen und ihrem großen Tag.</p><div class="fl" id="bfl"></div><div class="bg" id="bgr"></div></div>
 </div>
+<div class="lx" id="lx" role="dialog" aria-modal="true" aria-label="Foto"><img id="lxi" alt=""><button class="x" id="lxx" aria-label="Schließen">×</button><button class="pv" id="lxp" aria-label="Zurück">‹</button><button class="nx" id="lxn" aria-label="Weiter">›</button><p id="lxc"></p></div>
 <div class="dl" id="dl" role="dialog" aria-modal="true" aria-labelledby="dlt">
   <div class="tb"><div class="w"><strong>JE MILIYA BRIDES</strong><button id="dpv" aria-label="Zurück">←</button><button id="dnx" aria-label="Weiter">→</button><button id="dcl" data-i="b_x">Schließen</button></div></div>
   <div class="w"><div class="dg" id="dgl" tabindex="0"></div>
@@ -516,10 +596,10 @@ const def={};document.querySelectorAll('[data-i]').forEach(e=>def[e.dataset.i]=e
 let L='de',sel=[2,2,0,5];
 const fmt=n=>n.toLocaleString(L==='ar'?'ar-u-nu-latn':L==='en'?'en-GB':L==='ru'?'ru-RU':'de-DE')+' €';
 const ab={de:"ab",en:"from",tr:"başlangıç",ar:"ابتداءً من",ru:"от"};
-function opts(){const o=O[L];document.getElementById('opt').innerHTML=o.map((g,i)=>`<div><h3>${g[0]}</h3><div class="chips">${g[1].map((c,j)=>`<button data-g="${i}" data-c="${j}" aria-pressed="${sel[i]===j}">${c}</button>`).join('')}</div></div>`).join('');document.getElementById('sel').textContent=o.map((g,i)=>g[1][sel[i]]).join(' · ')}
+function opts(){const o=O[L];document.getElementById('opt').innerHTML=o.map((g,i)=>`<div><h3>${g[0]}</h3><div class="chips">${g[1].map((c,j)=>`<button data-g="${i}" data-c="${j}" aria-pressed="${sel[i]===j}">${c}</button>`).join('')}</div></div>`).join('');document.getElementById('sel').textContent=o.map((g,i)=>g[1][sel[i]]).join(' · ');skDraw()}
 function prices(){const li=['de','en','tr','ar','ru'].indexOf(L);document.getElementById('prl').innerHTML=P.map(p=>{const lo=p[5],up=p[6],hi=up??lo;return `<div class="row"><b>${p[li]}</b><i></i><span>${up?fmt(lo)+' – '+fmt(up):ab[L]+' '+fmt(lo)}</span></div>`}).join('')}
 function gal(){document.getElementById('gal').innerHTML=G.map(g=>`<figure><img src="img/${g[0]}.jpg" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('')}
-function lang(l){L=l;{const g=document.getElementById('lgb');if(g)g.textContent=l.toUpperCase()}const d=T[l];document.querySelectorAll('[data-i]').forEach(e=>{const v=d[e.dataset.i]??T.de[e.dataset.i];if(v!=null)e.textContent=v});document.querySelectorAll('[data-ph]').forEach(e=>{const v=d[e.dataset.ph]??T.de[e.dataset.ph];if(v)e.placeholder=v});document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));opts();prices();bridesUI();try{localStorage.setItem('jm-lang',l)}catch(e){}}
+function lang(l){L=l;{const g=document.getElementById('lgb');if(g)g.textContent=l.toUpperCase()}const d=T[l];document.querySelectorAll('[data-i]').forEach(e=>{const v=d[e.dataset.i]??T.de[e.dataset.i];if(v!=null)e.textContent=v});document.querySelectorAll('[data-ph]').forEach(e=>{const v=d[e.dataset.ph]??T.de[e.dataset.ph];if(v)e.placeholder=v});document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));opts();prices();bridesUI();qzUI();try{localStorage.setItem('jm-lang',l)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{lang(b.dataset.l);lgT(false)}));
 const LG=document.getElementById('lg'),LGB=document.getElementById('lgb');function lgT(o){LG.classList.toggle('o',o);LGB.setAttribute('aria-expanded',o)}
 LGB.addEventListener('click',e=>{e.stopPropagation();lgT(!LG.classList.contains('o'))});document.addEventListener('click',e=>{if(!LG.contains(e.target))lgT(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')lgT(false)});
@@ -603,6 +683,225 @@ document.getElementById('dpv').addEventListener('click',()=>openB((cur-1+B.lengt
 document.addEventListener('keydown',e=>{if(cur<0){if(e.key==='Escape'&&BL.classList.contains('o'))closeL();return}if(e.key==='Escape')closeB();if(e.key==='ArrowRight')openB((cur+1)%B.length);if(e.key==='ArrowLeft')openB((cur-1+B.length)%B.length)});
 function fromHash(){const m=location.hash.match(/^#brides-(.+)$/);if(m){const i=B.findIndex(b=>b.s===m[1]);if(i>=0)openB(i,false)}}
 window.addEventListener('hashchange',fromHash);
+
+/* JE MILIYA – fashion sketch renderer (layered SVG, no dependencies)
+   sketch(s, opt) -> SVG string
+   s = [color 0-2, silhouette 0-3, sleeves 0-4, neckline 0-5]
+   silhouette: 0 Meerjungfrau, 1 Fit&Flare, 2 A-Linie, 3 Prinzessin
+   sleeves:    0 Langarm, 1 3/4, 2 T-Shirt, 3 Cap, 4 Breite Träger
+   neckline:   0 U-Boot, 1 Neckholder, 2 Off-Shoulder, 3 Stehkragen, 4 Rundhals, 5 V
+*/
+function sketch(s, o){
+  o = o || {};
+  const uid = o.id || 'sk';
+  const COL = [['#f4e7dd','#e7d3c4'],['#ead3c2','#d9bba6'],['#f9f4e8','#e9dfca']][s[0]];
+  const [fill, shade] = COL;
+  const INK = '#3a2e2a', SKIN = '#ecdcd1', SKINL = '#d9c6b9';
+  const sil = s[1], slv = s[2], nk = s[3];
+  const M = x => 320 - x;                       // mirror x
+  const P = pts => pts.map(p => p.join(',')).join(' ');
+  // arm geometry (left), mirrored for right
+  const OUT = [[100,99],[93,118],[89,170],[86,232],[90,300],[96,345]];
+  const INN = [[112,128],[108,178],[104,236],[104,300],[107,345]];
+  const at = (arr, y) => { for (let i = 0; i < arr.length - 1; i++) { const [x1,y1] = arr[i], [x2,y2] = arr[i+1]; if (y >= y1 && y <= y2) return x1 + (x2 - x1) * (y - y1) / (y2 - y1); } return y < arr[0][1] ? arr[0][0] : arr[arr.length-1][0]; };
+  const mirrorPath = d => d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g, (m, x, y) => (320 - +x).toFixed(1) + ',' + y);
+
+  let g = '';
+  g += `<defs>
+  <linearGradient id="${uid}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${fill}"/><stop offset=".75" stop-color="${fill}"/><stop offset="1" stop-color="${shade}"/></linearGradient>
+  <pattern id="${uid}l" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+    <g fill="none" stroke="${INK}" stroke-width=".45" opacity=".32"><circle cx="7" cy="7" r="1.6"/><path d="M7 3.6v-1.6M7 10.4v1.6M3.6 7h-1.6M10.4 7h1.6"/></g>
+  </pattern>
+  <pattern id="${uid}t" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".55" fill="${INK}" opacity=".18"/></pattern>
+  </defs>`;
+
+  // ---------- figure (faceless croquis) ----------
+  const armL = `M${P(OUT)} L${P([...INN].reverse())} Z`;
+  g += `<g fill="${SKIN}" stroke="${SKINL}" stroke-width=".8">`;
+  g += `<path d="${armL}"/><path d="${mirrorPath(armL)}"/>`;
+  g += `<ellipse cx="100" cy="356" rx="6" ry="11"/><ellipse cx="220" cy="356" rx="6" ry="11"/>`;
+  g += `<path d="M152,60 L151,86 L169,86 L168,60 Z"/>`;
+  g += `<path d="M151,84 C135,88 112,92 101,99 L112,128 L130,214 L190,214 L208,128 L219,99 C208,92 185,88 169,84 Z"/>`;
+  g += `<ellipse cx="160" cy="42" rx="15" ry="19"/>`;
+  g += `</g>`;
+  g += `<path d="M146,36 C146,18 174,18 175,36 C171,27 152,27 146,36 Z" fill="${INK}" opacity=".78"/><circle cx="160" cy="20" r="7.5" fill="${INK}" opacity=".78"/>`;
+
+  // ---------- skirt ----------
+  const SK = [
+    'M131,212 C114,245 112,282 118,330 C122,382 125,430 129,468 C112,520 72,570 42,612 Q160,646 302,618 C232,562 201,512 191,468 C195,430 198,382 202,330 C208,282 206,245 189,212 Z',
+    'M131,212 C116,242 114,272 119,302 C121,340 104,420 64,606 Q160,632 256,606 C216,420 199,340 201,302 C206,272 204,242 189,212 Z',
+    'M131,212 C121,300 74,476 44,606 Q160,634 276,606 C246,476 199,300 189,212 Z',
+    'M131,212 C108,246 40,326 18,600 Q160,648 302,600 C280,326 212,246 189,212 Z'][sil];
+  g += `<path d="${SK}" fill="url(#${uid}g)" stroke="${INK}" stroke-width="1.15" stroke-linejoin="round"/>`;
+  g += `<path d="${SK}" fill="url(#${uid}t)" stroke="none"/>`;
+  // folds
+  const FO = [
+    ['M150,470 C140,530 110,575 92,616','M170,470 C178,530 210,570 238,620','M160,474 C160,540 158,590 160,628'],
+    ['M146,320 C138,420 118,520 104,616','M174,320 C182,420 204,520 218,616','M160,322 C160,440 160,540 160,620'],
+    ['M146,240 C132,360 104,500 88,618','M174,240 C188,360 216,500 232,618','M160,240 C160,380 160,520 160,624'],
+    ['M146,232 C114,330 86,470 70,622','M174,232 C206,330 234,470 250,622','M160,236 C158,380 160,520 160,630','M138,250 C96,360 60,480 44,614','M182,250 C224,360 260,480 276,614']][sil];
+  g += `<clipPath id="${uid}c"><path d="${SK}"/></clipPath><g clip-path="url(#${uid}c)" fill="none" stroke="${INK}" stroke-width=".6" opacity=".38" stroke-linecap="round">${FO.map(d => `<path d="${d}"/>`).join('')}</g>`;
+  // lace appliqué scatter on upper skirt
+  g += `<path d="${SK}" fill="url(#${uid}l)" opacity=".75" clip-path="none" mask="url(#${uid}m)"/>`;
+  g += `<defs><linearGradient id="${uid}mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".25"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="${uid}m" maskUnits="userSpaceOnUse" x="0" y="200" width="320" height="460"><rect x="0" y="200" width="320" height="460" fill="url(#${uid}mg)"/></mask></defs>`;
+
+  // ---------- sleeves ----------
+  const bare = nk === 1 || nk === 2;            // halter / off-shoulder: no shoulder coverage
+  const straps = slv === 4 && !bare;
+  let sleeve = '';
+  if (slv !== 4) {
+    const top = nk === 2 ? 134 : 100;
+    const end = [343, 286, 158, 0][slv];
+    if (slv === 3) {
+      sleeve = nk === 2 ? '' : 'M103,99 C97,101 92,108 91,122 C98,126 106,127 113,128 Z';
+    } else {
+      const fl = [7, 4, 2][slv];
+      const o = [], i = [];
+      for (let y = top; y <= end; y += 6) o.push([+(at(OUT, y) - 2).toFixed(1), y]);
+      for (let y = end; y >= Math.max(top, 128); y -= 6) i.push([+(at(INN, y) + 1.5).toFixed(1), y]);
+      const yo = end + (slv === 0 ? 6 : 3);
+      sleeve = `M${nk === 2 ? `${(at(OUT, top) - 2).toFixed(1)},${top}` : '104,98'} L${P(o)} L${(at(OUT, end) - 2 - fl).toFixed(1)},${yo} L${(at(INN, end) + 1.5 + fl * .4).toFixed(1)},${yo} L${P(i)} ${nk === 2 ? `L${(at(INN, top) + 1).toFixed(1)},${top}` : 'L113,128'} Z`;
+    }
+  }
+  if (sleeve) {
+    const sheer = slv <= 1;
+    const st = `fill="${fill}" fill-opacity="${sheer ? .62 : 1}" stroke="${INK}" stroke-width="1" stroke-linejoin="round"`;
+    g += `<path d="${sleeve}" ${st}/><path d="${mirrorPath(sleeve)}" ${st}/>`;
+    if (sheer) g += `<path d="${sleeve}" fill="url(#${uid}l)"/><path d="${mirrorPath(sleeve)}" fill="url(#${uid}l)"/>`;
+  }
+
+  // ---------- bodice ----------
+  let B;
+  const sideL = 'L113,130 C115,150 118,178 131,212';
+  const sideR = 'L189,212 C202,178 205,150 207,130';
+  const sh = straps ? [125, 96] : [103, 99];
+  const shR = [M(sh[0]), sh[1]];
+  if (nk === 1) {          // halter
+    B = `M150,71 L156,72 L160,142 L164,72 L170,71 C186,96 200,114 207,132 ${'L189,212'.replace('L189,212','')}C205,150 202,178 189,212 L131,212 C118,178 115,150 113,132 C120,114 134,96 150,71 Z`;
+  } else if (nk === 2) {   // off-shoulder band + sweetheart
+    B = `M88,119 C102,121 114,121 124,122 C136,120 150,124 160,140 C170,124 184,120 196,122 C206,121 218,121 232,119 L233,134 C224,135 214,134 207,134 C205,150 202,178 189,212 L131,212 C118,178 115,150 113,134 C106,134 96,135 87,134 Z`;
+  } else {
+    const necks = {
+      0: `M${sh[0]},${sh[1]} L116,93 Q160,101 204,93 L${shR[0]},${shR[1]}`,
+      3: `M${sh[0]},${sh[1]} C120,92 140,88 147,86 L148,67 Q160,63 172,67 L173,86 C180,88 200,92 ${shR[0]},${shR[1]}`,
+      4: `M${sh[0]},${sh[1]} C118,94 132,90 141,88 Q160,116 179,88 C188,90 202,94 ${shR[0]},${shR[1]}`,
+      5: `M${sh[0]},${sh[1]} C118,94 132,90 142,88 L160,150 L178,88 C188,90 202,94 ${shR[0]},${shR[1]}`}[nk];
+    B = `${necks} ${straps ? 'L198,128 L207,130' : 'L207,130'} C205,150 202,178 189,212 L131,212 C118,178 115,150 ${straps ? '113,130 L122,128 Z' : '113,130 Z'}`;
+  }
+  g += `<path d="${B}" fill="${fill}" stroke="${INK}" stroke-width="1.15" stroke-linejoin="round"/>`;
+  g += `<path d="${B}" fill="url(#${uid}l)"/>`;
+  // boning / seams
+  g += `<g fill="none" stroke="${INK}" stroke-width=".55" opacity=".4"><path d="M146,${nk===5?152:nk===1?144:nk===2?142:132} C146,170 145,195 144,212"/><path d="M174,${nk===5?152:nk===1?144:nk===2?142:132} C174,170 175,195 176,212"/><path d="M130,150 C132,175 136,196 138,212"/><path d="M190,150 C188,175 184,196 182,212"/></g>`;
+  if (nk === 3) g += `<path d="M147.5,78 Q160,75 172.5,78" fill="none" stroke="${INK}" stroke-width=".7" opacity=".6"/>`;
+  // waist line + soft belt
+  g += `<path d="M131,212 Q160,218 189,212" fill="none" stroke="${INK}" stroke-width="1.2"/>`;
+  g += `<path d="M132,215.5 Q160,221.5 188,215.5" fill="none" stroke="${INK}" stroke-width=".5" opacity=".5"/>`;
+  return `<svg viewBox="0 0 320 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${o.label || ''}">${g}</svg>`;
+}
+
+const QZ={
+de:{ey:"Stil-Test",t:"Welche Braut bist Du?",p:"Sechs kurze Fragen – und Du siehst Deine Silhouette, Deine Details und echte JE MILIYA Bräute mit Deinem Stil.",go:"Test starten",min:"ca. 1 Minute",back:"Zurück",of:"von",again:"Test neu starten",res:"Dein Ergebnis",make:"Diesen Stil gestalten",book:"Termin buchen",wa:"Ergebnis per WhatsApp senden",pal:"Deine Farbe",acc:"Dazu passt",real:"Echte Bräute mit Deinem Stil",draft:"Dein Entwurf",
+q:[["Wo feierst Du Deine Hochzeit?",["Schloss oder großer Ballsaal","Elegante Stadt-Location","Garten oder Natur","Am Meer oder im Ausland"]],
+["Welcher Satz beschreibt Dich am besten?",["Märchenhaft und romantisch","Glamourös und figurbetont","Zeitlos und natürlich","Modern und klar"]],
+["Was soll an Deinem Kleid besonders sein?",["Viel Volumen und Tüll","Feine Spitze und Applikationen","Glitzer und Perlen","Klare Linien, wenig Dekor"]],
+["Welcher Ausschnitt gefällt Dir?"],["Welche Ärmel wünschst Du Dir?"],["Welcher Farbton passt zu Dir?"]],
+r:[["Die Glamouröse","Ein Meerjungfrau-Schnitt betont Deine Figur bis zum Knie und öffnet sich zu einer dramatischen Schleppe. Für Bräute, die einen großen Auftritt lieben.",["Lange Kathedralen-Schleppe für den Einzug","Schlichter Schleier, damit der Schnitt wirkt","Statement-Ohrringe statt Kette"]],
+["Die Moderne","Fit & Flare ist körpernah und schwingt ab der Hüfte sanft aus – elegant, bequem und perfekt für Stadt-Locations.",["Feiner Gürtel aus Perlen oder Kristallen","Glatter Schleier in Fingerspitzen-Länge","Minimalistischer Schmuck"]],
+["Die zeitlose Romantikerin","Die A-Linie fällt leicht und fließend und schmeichelt jeder Figur. Natürlich, elegant und wunderbar zum Tanzen.",["Langer Spitzenschleier","Haarschmuck mit Blüten oder Perlen","Leichter Brautstrauß mit Gräsern"]],
+["Die Märchenprinzessin","Ein Prinzessinnenkleid mit voluminösem Rock und schmaler Taille – Dein großer Moment wie im Märchen.",["Krone oder Diadem","Langer Schleier mit Spitzenkante","Handschuhe für den klassischen Look"]]],
+det:["Wir planen mehrere Lagen Tüll für maximales Volumen.","Wir zeigen Dir im Store unsere Spitzen und Applikationen.","Wir setzen Glitzer und Perlen gezielt am Oberteil ein.","Wir halten das Kleid klar und reduzieren die Details."],
+msg:"Hallo JE MILIYA, mein Stil-Test-Ergebnis: "},
+en:{ey:"Style quiz",t:"What kind of bride are you?",p:"Six short questions – and you will see your silhouette, your details and real JE MILIYA brides with your style.",go:"Start the quiz",min:"about 1 minute",back:"Back",of:"of",again:"Start again",res:"Your result",make:"Design this style",book:"Book an appointment",wa:"Send result via WhatsApp",pal:"Your colour",acc:"Goes well with",real:"Real brides with your style",draft:"Your design",
+q:[["Where are you celebrating your wedding?",["A castle or grand ballroom","An elegant city venue","A garden or outdoors","By the sea or abroad"]],
+["Which sentence describes you best?",["Fairytale and romantic","Glamorous and figure-hugging","Timeless and natural","Modern and clean"]],
+["What should make your dress special?",["Lots of volume and tulle","Delicate lace and appliqués","Sparkle and pearls","Clean lines, little decoration"]],
+["Which neckline do you like?"],["Which sleeves would you like?"],["Which shade suits you?"]],
+r:[["The Glamorous One","A mermaid cut follows your figure down to the knee and opens into a dramatic train. For brides who love a big entrance.",["A long cathedral train for the entrance","A simple veil so the cut stands out","Statement earrings instead of a necklace"]],
+["The Modern One","Fit & flare is close to the body and gently flares from the hips – elegant, comfortable and perfect for city venues.",["A fine belt of pearls or crystals","A plain fingertip-length veil","Minimalist jewellery"]],
+["The Timeless Romantic","The A-line falls lightly and flows, flattering every figure. Natural, elegant and wonderful for dancing.",["A long lace veil","Hair accessories with flowers or pearls","A light bouquet with grasses"]],
+["The Fairytale Princess","A princess dress with a full skirt and a slim waist – your big moment, just like a fairytale.",["A crown or tiara","A long veil with a lace edge","Gloves for a classic look"]]],
+det:["We plan several layers of tulle for maximum volume.","We will show you our laces and appliqués in the store.","We place sparkle and pearls on the bodice.","We keep the dress clean and reduce the details."],
+msg:"Hello JE MILIYA, my style quiz result: "},
+tr:{ey:"Stil testi",t:"Nasıl bir gelinsin?",p:"Altı kısa soru – silüetini, detaylarını ve senin tarzındaki gerçek JE MILIYA gelinlerini gör.",go:"Teste başla",min:"yaklaşık 1 dakika",back:"Geri",of:"/",again:"Testi yeniden başlat",res:"Sonucun",make:"Bu stili tasarla",book:"Randevu al",wa:"Sonucu WhatsApp ile gönder",pal:"Rengin",acc:"Yanına yakışanlar",real:"Senin tarzındaki gerçek gelinler",draft:"Tasarımın",
+q:[["Düğünün nerede olacak?",["Şato ya da büyük balo salonu","Şık bir şehir mekânı","Bahçe ya da doğa","Deniz kenarı ya da yurt dışı"]],
+["Seni en iyi hangi cümle anlatıyor?",["Masalsı ve romantik","Göz alıcı ve vücudu saran","Zamansız ve doğal","Modern ve sade"]],
+["Elbiseni özel kılan ne olsun?",["Bol hacim ve tül","İnce dantel ve aplikeler","Işıltı ve inciler","Net çizgiler, az süsleme"]],
+["Hangi yaka hoşuna gidiyor?"],["Nasıl kollar istersin?"],["Hangi renk tonu sana uyar?"]],
+r:[["Göz Alıcı Gelin","Balık kesim dizlere kadar vücudunu sarar ve etkileyici bir kuyrukla açılır. Büyük bir giriş yapmayı seven gelinler için.",["Girişin için uzun katedral kuyruk","Kesim öne çıksın diye sade bir duvak","Kolye yerine iddialı küpeler"]],
+["Modern Gelin","Fit & Flare vücuda yakın durur ve kalçadan itibaren hafifçe açılır – şık, rahat ve şehir mekânları için ideal.",["İnci ya da kristal ince kemer","Parmak ucu boyunda sade duvak","Minimalist takılar"]],
+["Zamansız Romantik","A kesim hafif ve akıcı düşer, her vücuda yakışır. Doğal, zarif ve dans etmek için harika.",["Uzun dantel duvak","Çiçekli ya da incili saç aksesuarı","Kır otlarıyla hafif bir gelin buketi"]],
+["Masal Prensesi","Kabarık etekli ve ince belli bir prenses gelinlik – büyük günün tıpkı bir masal gibi.",["Taç","Dantel kenarlı uzun duvak","Klasik görünüm için eldiven"]]],
+det:["Maksimum hacim için birkaç kat tül planlıyoruz.","Dantel ve aplikelerimizi mağazada sana gösteriyoruz.","Işıltı ve incileri üst kısımda kullanıyoruz.","Elbiseyi sade tutuyor, detayları azaltıyoruz."],
+msg:"Merhaba JE MILIYA, stil testi sonucum: "},
+ar:{ey:"اختبار الأسلوب",t:"أي عروس أنتِ؟",p:"ستة أسئلة قصيرة – لتري قصّتك وتفاصيلك وعرائس حقيقيات من JE MILIYA بأسلوبك.",go:"ابدئي الاختبار",min:"دقيقة تقريباً",back:"رجوع",of:"من",again:"إعادة الاختبار",res:"نتيجتك",make:"صمّمي هذا الأسلوب",book:"احجزي موعداً",wa:"أرسلي النتيجة عبر واتساب",pal:"لونك",acc:"يناسبه",real:"عرائس حقيقيات بأسلوبك",draft:"تصميمك",
+q:[["أين ستقيمين حفل زفافك؟",["قصر أو قاعة احتفالات كبيرة","مكان أنيق في المدينة","حديقة أو في الطبيعة","على البحر أو في الخارج"]],
+["أي جملة تصفك أفضل؟",["حالمة ورومانسية","فاتنة وتحب القصّات الضيقة","كلاسيكية وطبيعية","عصرية وبسيطة"]],
+["ما الذي يجعل فستانك مميزاً؟",["حجم كبير وتول","دانتيل ناعم وتطريزات","لمعان ولؤلؤ","خطوط واضحة وزينة قليلة"]],
+["أي فتحة رقبة تعجبك؟"],["أي أكمام تفضلين؟"],["أي لون يناسبك؟"]],
+r:[["العروس الفاتنة","قصّة حورية البحر تبرز قوامك حتى الركبة ثم تنفتح بذيل لافت. للعرائس اللواتي يحببن الدخول المبهر.",["ذيل طويل للدخول","طرحة بسيطة لتبرز القصّة","أقراط لافتة بدل العقد"]],
+["العروس العصرية","قصّة Fit & Flare قريبة من الجسم وتتسع بهدوء من الوركين – أنيقة ومريحة ومثالية لأماكن المدينة.",["حزام رفيع من اللؤلؤ أو الكريستال","طرحة ناعمة بطول أطراف الأصابع","مجوهرات بسيطة"]],
+["الرومانسية الكلاسيكية","قصّة A تنساب بخفة وتناسب كل قوام. طبيعية وأنيقة ورائعة للرقص.",["طرحة دانتيل طويلة","إكسسوار شعر بالزهور أو اللؤلؤ","باقة خفيفة مع أعشاب"]],
+["أميرة الحكايات","فستان أميرة بتنورة واسعة وخصر نحيل – لحظتك الكبيرة كأنها حكاية.",["تاج","طرحة طويلة بحافة دانتيل","قفازات لإطلالة كلاسيكية"]]],
+det:["نخطط لعدة طبقات من التول لأقصى حجم.","نريك الدانتيل والتطريزات في المتجر.","نضع اللمعان واللؤلؤ على الجزء العلوي.","نحافظ على بساطة الفستان ونقلل التفاصيل."],
+msg:"مرحباً JE MILIYA، نتيجة اختبار الأسلوب: "},
+ru:{ey:"Стиль-тест",t:"Какая ты невеста?",p:"Шесть коротких вопросов – и ты увидишь свой силуэт, детали и настоящих невест JE MILIYA в твоём стиле.",go:"Начать тест",min:"около 1 минуты",back:"Назад",of:"из",again:"Пройти заново",res:"Твой результат",make:"Создать этот стиль",book:"Записаться",wa:"Отправить результат в WhatsApp",pal:"Твой цвет",acc:"Подойдёт к нему",real:"Настоящие невесты в твоём стиле",draft:"Твой эскиз",
+q:[["Где пройдёт твоя свадьба?",["Замок или большой бальный зал","Элегантное место в городе","Сад или природа","У моря или за границей"]],
+["Какая фраза описывает тебя лучше всего?",["Сказочная и романтичная","Гламурная, подчёркивающая фигуру","Вне времени и естественная","Современная и лаконичная"]],
+["Что должно сделать платье особенным?",["Много объёма и фатина","Тонкое кружево и аппликации","Блеск и жемчуг","Чистые линии, минимум декора"]],
+["Какой вырез тебе нравится?"],["Какие рукава ты хочешь?"],["Какой оттенок тебе подходит?"]],
+r:[["Гламурная невеста","Силуэт «русалка» подчёркивает фигуру до колена и раскрывается эффектным шлейфом. Для невест, которые любят яркий выход.",["Длинный соборный шлейф","Простая фата, чтобы был виден крой","Крупные серьги вместо колье"]],
+["Современная невеста","Fit & Flare облегает фигуру и мягко расширяется от бёдер – элегантно, удобно и идеально для городских площадок.",["Тонкий пояс из жемчуга или кристаллов","Гладкая фата до кончиков пальцев","Минималистичные украшения"]],
+["Романтика вне времени","А-силуэт ложится легко и струится, подходит любой фигуре. Естественно, элегантно и прекрасно для танцев.",["Длинная кружевная фата","Украшение для волос с цветами или жемчугом","Лёгкий букет с травами"]],
+["Сказочная принцесса","Платье-принцесса с пышной юбкой и тонкой талией – твой главный момент, как в сказке.",["Корона или диадема","Длинная фата с кружевным краем","Перчатки для классического образа"]]],
+det:["Мы планируем несколько слоёв фатина для максимального объёма.","Мы покажем тебе наши кружева и аппликации в салоне.","Мы добавим блеск и жемчуг на лиф.","Мы сохраним платье лаконичным и уменьшим детали."],
+msg:"Здравствуйте, JE MILIYA! Мой результат стиль-теста: "}};
+
+const SKC={de:"Live-Skizze",en:"Live sketch",tr:"Canlı eskiz",ar:"رسم مباشر",ru:"Эскиз в реальном времени"};
+const NQ={de:"Stil-Test",en:"Style quiz",tr:"Stil testi",ar:"اختبار الأسلوب",ru:"Стиль-тест"};
+for(const l in NQ)T[l].nQ=NQ[l];
+function skDraw(){const o=O[L];document.getElementById('sk').innerHTML=sketch(sel,{id:'kz',label:o.map((g,i)=>g[1][sel[i]]).join(', ')})+`<figcaption>${SKC[L]}</figcaption>`}
+/* style quiz */
+const QS=[[[1,0,0,3],[2,3,0,0],[0,1,3,0],[2,1,2,0]],[[0,0,1,3],[3,1,0,0],[0,1,3,0],[1,3,1,0]],[[0,0,1,3],[1,1,2,1],[2,1,0,2],[1,3,1,0]]];
+const QM=[null,null,null,[3,[2,5,3,0]],[2,[0,3,1,4]],[0,[2,1,0]]];
+const SWC=['#f4e7dd','#ead3c2','#f9f4e8'];
+let qi=-1,qa=[];
+function qRes(){const sc=[0,0,0,0];for(let k=0;k<3;k++)QS[k][qa[k]].forEach((v,j)=>sc[j]+=v);const top=Math.max(...sc);const t=sc.map((v,j)=>v===top?j:-1).filter(j=>j>=0);let si=t[0];if(t.length>1){const p=QS[1][qa[1]];si=t.sort((a,b)=>p[b]-p[a])[0]}
+ const r=[0,si,0,0];r[3]=QM[3][1][qa[3]];r[2]=QM[4][1][qa[4]];r[0]=QM[5][1][qa[5]];return r}
+function qzUI(){const q=QZ[L];document.getElementById('qey').textContent=q.ey;document.getElementById('qt').textContent=q.t;document.getElementById('qpp').textContent=q.p;const el=document.getElementById('qs');const o=O[L];
+ if(qi<0){el.innerHTML=`<div class="qst"><button class="btn f" id="qgo">${q.go} →</button><small>${q.min} · 6 ${L==='tr'?'soru':L==='en'?'questions':L==='ru'?'вопросов':L==='ar'?'أسئلة':'Fragen'}</small></div>`;return}
+ if(qi<6){const Q=q.q[qi];const opts=QM[qi]?QM[qi][1].map(j=>o[QM[qi][0]][1][j]):Q[1];
+  el.innerHTML=`<div class="qp"><i style="width:${qi/6*100}%"></i></div><div class="qg"><div><div class="qn">${String(qi+1).padStart(2,'0')}<small>${q.of} 06</small></div><h3>${esc(Q[0])}</h3>${qi>0?`<button class="qb" id="qbk">← ${q.back}</button>`:''}</div><div class="qa">${opts.map((t,j)=>`<button data-a="${j}" aria-pressed="${qa[qi]===j}"><b>${'ABCD'[j]}</b>${esc(t)}</button>`).join('')}</div></div>`;return}
+ const r=qRes(),R=q.r[r[1]],tag=['Meerjungfrau','Meerjungfrau','A-Linie','Prinzessin'][r[1]],u=BU[L];
+ let ph=B.map((b,i)=>[b,i]).filter(([b])=>b.tags.includes(tag));if(r[1]===1)ph=ph.concat(B.map((b,i)=>[b,i]).filter(([b])=>b.tags.includes('A-Linie')&&!b.tags.includes('Prinzessin')));ph=ph.slice(0,3);
+ const name=o.map((g,i)=>g[1][r[i]]);
+ el.innerHTML=`<div class="qp"><i style="width:100%"></i></div><div class="qr"><figure class="sk">${sketch(r,{id:'qz',label:name.join(', ')})}<figcaption>${esc(q.draft)}</figcaption></figure><div><p class="dr">${q.res}</p><h3>${esc(R[0])}</h3><p class="ds">${esc(R[1])}</p><p class="sp">${esc(q.det[qa[2]])}</p>
+ <div class="qk"><div><h4>${q.draft}</h4><ul>${[1,3,2].map(i=>`<li>${esc(o[i][0])}: ${esc(name[i])}</li>`).join('')}</ul><h4 style="margin-top:18px">${q.pal}</h4><div class="sw"><i style="background:${SWC[r[0]]}"></i><span>${esc(name[0])}</span></div></div><div><h4>${q.acc}</h4><ul>${R[2].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></div>
+ <div class="qc"><button class="btn f" id="qmk">${q.make} →</button><a class="btn" href="https://tidycal.com/jemiliya-haute-couture">${q.book}</a><a class="btn" id="qwa" target="_blank" rel="noopener" href="https://wa.me/4915788168822?text=${encodeURIComponent(q.msg+R[0]+' – '+[1,3,2,0].map(i=>name[i]).join(' · '))}">${q.wa}</a></div>
+ <button class="qb" id="qre">↺ ${q.again}</button></div></div>
+ ${ph.length?`<div class="qph"><h4>${q.real}</h4><div>${ph.map(([b,i])=>`<button data-n="${i}"><div class="im"><img src="brides/${esc(b.p[0])}" alt="${esc(b.t)}" loading="lazy"></div><span>${esc(b.t)}</span></button>`).join('')}</div></div>`:''}`}
+document.getElementById('qs').addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const top=()=>document.getElementById('stiltest').scrollIntoView({behavior:RM?'auto':'smooth'});
+ if(t.id==='qgo'){qi=0;qa=[];qzUI();return}
+ if(t.dataset.a!=null){qa[qi]=+t.dataset.a;t.setAttribute('aria-pressed','true');setTimeout(()=>{qi++;qzUI();if(qi===6||innerWidth<820)top()},RM?0:220);return}
+ if(t.id==='qbk'){qi--;qzUI();return}
+ if(t.id==='qre'){qi=0;qa=[];qzUI();top();return}
+ if(t.id==='qmk'){sel=qRes();opts();document.getElementById('konzept').scrollIntoView({behavior:RM?'auto':'smooth'});return}
+ if(t.dataset.n!=null){openB(+t.dataset.n)}});
+/* lightbox */
+const LX=document.getElementById('lx'),LXI=document.getElementById('lxi');let lxs=[],lxk=0,lxf=null;
+function lxShow(k){lxk=(k+lxs.length)%lxs.length;LXI.src=lxs[lxk][0];LXI.alt=lxs[lxk][1];document.getElementById('lxc').textContent=(lxs[lxk][1]?lxs[lxk][1]+'  ·  ':'')+(lxk+1)+' / '+lxs.length}
+function lxOpen(list,k){lxs=list;lxf=document.activeElement;LX.classList.add('o');document.body.style.overflow='hidden';lxShow(k);document.getElementById('lxx').focus({preventScroll:true})}
+function lxClose(){LX.classList.remove('o');if(!document.getElementById('dl').classList.contains('o')&&!BL.classList.contains('o'))document.body.style.overflow='';if(lxf)lxf.focus({preventScroll:true})}
+document.getElementById('lxx').addEventListener('click',lxClose);document.getElementById('lxn').addEventListener('click',()=>lxShow(lxk+1));document.getElementById('lxp').addEventListener('click',()=>lxShow(lxk-1));
+LX.addEventListener('click',e=>{if(e.target===LX)lxClose()});
+let lsx=null;LX.addEventListener('touchstart',e=>lsx=e.touches[0].clientX,{passive:true});LX.addEventListener('touchend',e=>{if(lsx==null)return;const d=e.changedTouches[0].clientX-lsx;if(Math.abs(d)>40)lxShow(lxk+(d<0?1:-1)*(document.dir==='rtl'?-1:1));lsx=null});
+document.addEventListener('keydown',e=>{if(!LX.classList.contains('o'))return;e.stopImmediatePropagation();if(e.key==='Escape')lxClose();if(e.key==='ArrowRight')lxShow(lxk+(document.dir==='rtl'?-1:1));if(e.key==='ArrowLeft')lxShow(lxk-(document.dir==='rtl'?-1:1))},true);
+const lxFrom=(box,cap)=>e=>{const im=e.target.closest('img');if(!im)return;const all=[...box.querySelectorAll('img')];lxOpen(all.map(x=>[x.currentSrc||x.src,cap?cap(x):x.alt]),all.indexOf(im))};
+{const g=document.getElementById('gal');g.addEventListener('click',lxFrom(g,x=>x.alt));const d=document.getElementById('dgl');d.addEventListener('click',lxFrom(d,x=>x.alt))}
+/* reveal on scroll */
+if(!RM&&'IntersectionObserver' in window){document.documentElement.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -4% 0px'});
+ document.querySelectorAll('main section:not(:first-of-type) .w > *, section:not(:first-of-type) .w > *').forEach((el,i)=>{if(el.matches('section,.kg,.steps,.cards,.qs')||el.closest('header,footer,.bl,.dl,#mbar')||el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');const sib=[...el.parentElement.children].indexOf(el);el.style.transitionDelay=Math.min(sib,3)*90+'ms';io.observe(el)});
+ document.querySelectorAll('.kg button,.steps > div,.cards > *').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');el.style.transitionDelay=([...el.parentElement.children].indexOf(el)%4)*110+'ms';io.observe(el)})}
+
 gal();let s='de';try{s=localStorage.getItem('jm-lang')||'de'}catch(e){}lang(T[s]?s:'de');fromHash();
 }
 </script>
