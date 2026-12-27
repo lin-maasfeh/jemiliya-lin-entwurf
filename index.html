@@ -208,7 +208,7 @@ nav a:hover{color:var(--rose)}
   <a class="logo" href="#top" aria-label="JE MILIYA"><img src="img/logo.png" alt="JE MILIYA"></a>
   <button class="menu" id="mb" aria-label="Menü" aria-expanded="false">☰</button>
   <nav id="nv">
-    <a href="#kollektion" data-i="eyK">Kollektion</a><a href="#brides">Brides</a><a href="#abendmode" data-i="abE">Abendmode</a><a href="#stiltest" data-i="nQ">Stil-Test</a><a href="#konzept" data-i="n2">Dein Kleid</a><a href="#preise" data-i="n3">Preise</a><a href="#bewertungen" data-i="n4">Bewertungen</a><a href="#standorte" data-i="n5">Standorte</a><a href="#kontakt" data-i="n7">Kontakt</a>
+    <a href="#kollektion" data-i="eyK">Kollektion</a><a href="#brides">Brides</a><a href="#abendmode" data-i="abE">Abendmode</a><a href="#stiltest" data-i="nQ">Stil-Test</a><a href="#konzept" data-i="n2">Dein Kleid</a><a href="#preise" data-i="n3">Preise</a><a href="#standorte" data-i="n5">Standorte</a><a href="#bewertungen" data-i="n4">Bewertungen</a><a href="#kontakt" data-i="n7">Kontakt</a>
   </nav>
   <div class="lg" id="lg"><button id="lgb" aria-haspopup="true" aria-expanded="false" aria-label="Sprache / Language">DE</button>
     <div class="lang" role="menu">
@@ -228,10 +228,10 @@ nav a:hover{color:var(--rose)}
 .hero .bt{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .hero .btn{color:#fff}.hero .btn.f{background:#fff;color:#2b2421;border-color:#fff}
 .stats{background:var(--band)}
-.stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));text-align:center;padding-block:26px;gap:10px}
+.stats .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;padding-block:26px;gap:10px}
 .stats b{display:block;font:200 clamp(28px,3.6vw,42px)/1.15 Jost,sans-serif;letter-spacing:.02em}
 .stats span{font-size:14px;color:var(--mute)}
-@media(max-width:640px){.stats .w{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+@media(max-width:640px){.stats .w{gap:6px}.stats span{font-size:12.5px;line-height:1.3;display:block}}
 </style>
 <div class="hero" id="top">
   <img class="pv" src="img/poster.jpg" alt="">
@@ -245,13 +245,6 @@ nav a:hover{color:var(--rose)}
     </div>
   </div>
 </div>
-<div class="stats"><div class="w">
-  <div><b>4,9</b><span data-i="s1">599 Google-Bewertungen</span></div>
-  <div><b>101K</b><span data-i="s2">Follower auf Instagram</span></div>
-  <div><b>324K</b><span data-i="s3">Follower auf TikTok</span></div>
-  <div><b>1.000 m²</b><span data-i="s4">Concept Store</span></div>
-</div></div>
-
 <style>
 .duo{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
 .duo img{aspect-ratio:4/5;object-fit:cover;width:100%}
@@ -389,6 +382,24 @@ nav a:hover{color:var(--rose)}
   </div>
   <p class="bft"><button class="btn" id="bopen" type="button" data-i="b_all">Alle Bräute ansehen</button></p>
 </div></section>
+<section class="us" id="jemila"><div class="w duo">
+  <img src="img/jemila.jpg" alt="Jemila Nuri zwischen Brautkleidern im Store" loading="lazy">
+  <div>
+    <p class="ey" data-i="ey5">Über uns</p><h2 data-i="uT">Jemila, die Kleiderflüsterin</h2>
+    <p class="serif uq" data-i="uq1" dir="auto">„Da habe ich ‚Tüll und Tränen‘ geguckt und mir gedacht: Ach, das sieht aber toll aus, wie glücklich die Mädels sind, wenn die ihr Traumkleid gefunden haben.“</p>
+    <p data-i="u1">So fing alles an. Die beiden starteten von zu Hause aus, mit Abendkleidern. Dass sie einmal ein Brautmodengeschäft eröffnen würde, oder sogar mehrere, hätte Jemila selbst nicht gedacht. Heute kennt man JE MILIYA aus genau dieser Sendung: „Zwischen Tüll und Tränen“ auf VOX.</p>
+    <p data-i="u2">In Düsseldorf ist sie geboren, in Mönchengladbach aufgewachsen. Als Kind fuhr sie oft mit der Familie nach Düsseldorf und freute sich jedes Mal. Jetzt steht dort ihr eigener Store: „Einfach back to the roots.“</p>
+  </div>
+</div>
+<div class="w uh"><img src="img/nuris-neu.jpg" alt="Jemila und Hamid Nuri" loading="lazy"><div class="ut"><h3>That's us – The Nuris</h3><p data-i="u3">Dahinter stecken viel Arbeit und schlaflose Nächte. Und Hamid, der in schweren Momenten sagt: „Lass den Kopf nicht hängen. Wir geben Vollgas und wir machen weiter.“</p></div>
+  <div class="uz"><p class="ue" data-i="u4">„Dass ihr immer groß träumen sollt im Leben. Egal, was euch andere sagen.“</p><p class="us4" data-i="u5">Jemila Nuri, Eröffnung Düsseldorf, 12. Dezember 2026</p></div>
+</div></section>
+<section id="social" class="so"><div class="w">
+  <p class="ey" data-i="eyS">Folge uns</p><h2 data-i="soT">Hinter den Kulissen</h2>
+  <p class="ld" data-i="soP">Neue Kleider, echte Anproben und Momente aus dem Store – jeden Tag auf Instagram und TikTok.</p>
+  <div class="hs"><a class="btn bi" href="https://www.instagram.com/je_miliya/"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>Instagram · 101K</a><a class="btn bi" href="https://www.tiktok.com/@je_miliya"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 3.5v11.3a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.5 3.5c.5 2.7 2.4 4.5 5 4.7"/></svg>TikTok · 324K</a></div>
+  <div class="sg hs2" id="reels"><button type="button" aria-label="Recap der Eröffnung in Düsseldorf"><video muted loop playsinline preload="none" poster="reels/recap.jpg" data-src="reels/recap-vorschau.mp4" data-full="reels/recap.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button><button type="button" aria-label="Kleid 1 oder Kleid 2? Unsere Gäste stimmen ab"><video muted loop playsinline preload="none" poster="reels/brautwahl.jpg" data-src="reels/brautwahl-vorschau.mp4" data-full="reels/brautwahl.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button><button type="button" aria-label="Jemila und Hamid antworten"><video muted loop playsinline preload="none" poster="reels/jemila-hamid.jpg" data-src="reels/jemila-hamid-vorschau.mp4" data-full="reels/jemila-hamid.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button><button type="button" aria-label="Unsere Gäste über Jemila und Hamid"><video muted loop playsinline preload="none" poster="reels/gaeste.jpg" data-src="reels/gaeste-vorschau.mp4" data-full="reels/gaeste.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button></div>
+</div></section>
 <div class="bl" id="bl" role="dialog" aria-modal="true" aria-label="JE MILIYA Brides">
   <div class="tb"><div class="w"><strong>JE MILIYA BRIDES</strong><button id="blc" data-i="b_x">Schließen</button></div></div>
   <div class="w in"><p class="ld" style="color:var(--mute);max-width:62ch;margin:0 0 20px" data-i="b_p">17 echte Bräute erzählen: wie sie ihr Kleid gefunden haben, von ihren Wurzeln, ihren Traditionen und ihrem großen Tag.</p><div class="fl" id="bfl"></div><div class="bg" id="bgr"></div></div>
@@ -472,11 +483,7 @@ nav a:hover{color:var(--rose)}
 .cards cite{display:block;margin-top:14px;font:400 12px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 @media(max-width:820px){.cards{grid-template-columns:1fr}}
 </style>
-<section id="bewertungen" class="rv"><div class="w" style="text-align:center">
-  <p class="ey" data-i="n4">Bewertungen</p><h2 data-i="r_t">Das sagen unsere Bräute</h2>
-  <div class="score"><b>4,9</b><span class="k">★★★★★</span><span data-i="r_n">599 Bewertungen auf Google</span></div>
-  <a class="btn" style="margin-top:8px" href="https://www.google.com/maps/place/?q=place_id:ChIJX5JdsPNTv0cR3wLg9dQD978" data-i="r_b">Alle Bewertungen auf Google</a>
-</div></section>
+
 
 <style>
 .us{background:var(--band)}
@@ -488,18 +495,7 @@ nav a:hover{color:var(--rose)}
 .uh>img{grid-row:1/3;width:100%;height:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 25%}
 .ut{align-self:end}.uh h3{font:400 clamp(27px,3.4vw,46px)/1.1 "Cormorant Garamond",serif;margin:0 0 14px}.ut p{margin:0}.uz{align-self:start}
 </style>
-<section class="us" id="jemila"><div class="w duo">
-  <img src="img/jemila.jpg" alt="Jemila Nuri zwischen Brautkleidern im Store" loading="lazy">
-  <div>
-    <p class="ey" data-i="ey5">Über uns</p><h2 data-i="uT">Jemila, die Kleiderflüsterin</h2>
-    <p class="serif uq" data-i="uq1" dir="auto">„Da habe ich ‚Tüll und Tränen‘ geguckt und mir gedacht: Ach, das sieht aber toll aus, wie glücklich die Mädels sind, wenn die ihr Traumkleid gefunden haben.“</p>
-    <p data-i="u1">So fing alles an. Die beiden starteten von zu Hause aus, mit Abendkleidern. Dass sie einmal ein Brautmodengeschäft eröffnen würde, oder sogar mehrere, hätte Jemila selbst nicht gedacht. Heute kennt man JE MILIYA aus genau dieser Sendung: „Zwischen Tüll und Tränen“ auf VOX.</p>
-    <p data-i="u2">In Düsseldorf ist sie geboren, in Mönchengladbach aufgewachsen. Als Kind fuhr sie oft mit der Familie nach Düsseldorf und freute sich jedes Mal. Jetzt steht dort ihr eigener Store: „Einfach back to the roots.“</p>
-  </div>
-</div>
-<div class="w uh"><img src="img/nuris-neu.jpg" alt="Jemila und Hamid Nuri" loading="lazy"><div class="ut"><h3>That's us – The Nuris</h3><p data-i="u3">Dahinter stecken viel Arbeit und schlaflose Nächte. Und Hamid, der in schweren Momenten sagt: „Lass den Kopf nicht hängen. Wir geben Vollgas und wir machen weiter.“</p></div>
-  <div class="uz"><p class="ue" data-i="u4">„Dass ihr immer groß träumen sollt im Leben. Egal, was euch andere sagen.“</p><p class="us4" data-i="u5">Jemila Nuri, Eröffnung Düsseldorf, 12. Dezember 2026</p></div>
-</div></section>
+
 
 <style>
 .loc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
@@ -566,12 +562,7 @@ nav a:hover{color:var(--rose)}
 .sg .si{position:absolute;inset-inline-end:10px;bottom:10px;color:#fff;z-index:1;width:18px;height:18px}
 
 </style>
-<section id="social" class="so"><div class="w">
-  <p class="ey" data-i="eyS">Folge uns</p><h2 data-i="soT">Hinter den Kulissen</h2>
-  <p class="ld" data-i="soP">Neue Kleider, echte Anproben und Momente aus dem Store – jeden Tag auf Instagram und TikTok.</p>
-  <div class="hs"><a class="btn bi" href="https://www.instagram.com/je_miliya/"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>Instagram · 101K</a><a class="btn bi" href="https://www.tiktok.com/@je_miliya"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 3.5v11.3a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.5 3.5c.5 2.7 2.4 4.5 5 4.7"/></svg>TikTok · 324K</a></div>
-  <div class="sg hs2" id="reels"><button type="button" aria-label="Recap der Eröffnung in Düsseldorf"><video muted loop playsinline preload="none" poster="reels/recap.jpg" data-src="reels/recap-vorschau.mp4" data-full="reels/recap.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button><button type="button" aria-label="Kleid 1 oder Kleid 2? Unsere Gäste stimmen ab"><video muted loop playsinline preload="none" poster="reels/brautwahl.jpg" data-src="reels/brautwahl-vorschau.mp4" data-full="reels/brautwahl.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button><button type="button" aria-label="Jemila und Hamid antworten"><video muted loop playsinline preload="none" poster="reels/jemila-hamid.jpg" data-src="reels/jemila-hamid-vorschau.mp4" data-full="reels/jemila-hamid.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button><button type="button" aria-label="Unsere Gäste über Jemila und Hamid"><video muted loop playsinline preload="none" poster="reels/gaeste.jpg" data-src="reels/gaeste-vorschau.mp4" data-full="reels/gaeste.mp4" aria-hidden="true" tabindex="-1"></video><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z"/></svg></span></button></div>
-</div></section>
+
 <style>
 .fq details{border-bottom:1px solid var(--line)}
 .fq summary{cursor:pointer;min-height:56px;display:flex;align-items:center;font-size:19px;font-weight:400;list-style:none}
@@ -608,6 +599,16 @@ input:focus,textarea:focus,select:focus,.btn:focus-visible,button:focus-visible{
 .soc .si{width:19px;height:19px}
 @media(max-width:820px){.ct .w{grid-template-columns:1fr}}
 </style>
+<div class="stats"><div class="w">
+  <div><b>101K</b><span data-i="s2">Follower auf Instagram</span></div>
+  <div><b>324K</b><span data-i="s3">Follower auf TikTok</span></div>
+  <div><b>1.000 m²</b><span data-i="s4">Concept Store</span></div>
+</div></div>
+<section id="bewertungen" class="rv"><div class="w" style="text-align:center">
+  <p class="ey" data-i="n4">Bewertungen</p><h2 data-i="r_t">Das sagen unsere Bräute</h2>
+  <div class="score"><b>4,9</b><span class="k">★★★★★</span><span data-i="r_n">599 Bewertungen auf Google</span></div>
+  <a class="btn" style="margin-top:8px" href="https://www.google.com/maps/place/?q=place_id:ChIJX5JdsPNTv0cR3wLg9dQD978" data-i="r_b">Alle Bewertungen auf Google</a>
+</div></section>
 <section id="kontakt" class="ct"><div class="w">
   <div>
     <p class="ey" data-i="n7">Kontakt</p><h2 data-i="c_t">Wir freuen uns auf Dich</h2>
@@ -671,8 +672,8 @@ en:[["Colour",["Light Nude","Nude","Ivory"]],["Silhouette",["Mermaid","Fit & Fla
 tr:[["Renk",["Açık Nude","Nude","Ivory"]],["Kesim",["Balık","Fit & Flare","A kesim","Prenses"]],["Kol",["Uzun kol","3/4 kol","Kısa kol","Cap kol","Geniş askı"]],["Yaka",["Kayık yaka","Boyundan bağlamalı","Omuz açık","Dik yaka","Bisiklet yaka","V yaka"]],["Kumaş",["Tül & dantel","Simli tül","Saten","3D çiçekler"]],["Duvak",["Yok","2 m","5 m","12 m"]]],
 ru:[["Цвет",["Светлый нюд","Нюд","Айвори"]],["Силуэт",["Русалка","Fit & Flare","А-силуэт","Принцесса"]],["Рукава",["Длинные","3/4","Короткие","Кэп","Широкие бретели"]],["Вырез",["Лодочка","Халтер","Открытые плечи","Воротник-стойка","Круглый","V-образный"]],["Ткань",["Фатин и кружево","Фатин с блеском","Атлас","3D-цветы"]],["Фата",["Без фаты","2 м","5 м","12 м"]]],
 ar:[["اللون",["نود فاتح","نود","عاجي"]],["القصة",["حورية البحر","Fit & Flare","قصة A","أميرة"]],["الأكمام",["طويلة","ثلاثة أرباع","قصيرة","Cap","حمالات عريضة"]],["فتحة العنق",["قارب","رقبة مربوطة","أكتاف مكشوفة","ياقة عالية","دائرية","على شكل V"]],["القماش",["تول ودانتيل","تول لامع","ساتان","زهور ثلاثية الأبعاد"]],["الطرحة",["بدون","2 م","5 م","12 م"]]]};
-const P=[["Brautkleider","Wedding dresses","Gelinlikler","فساتين الزفاف","Свадебные платья",1399,5999],["Prinzessinnenkleider","Princess dresses","Prenses gelinlikler","فساتين الأميرات","Платья принцессы",2499,5999],["Maßanfertigung","Made to measure","Kişiye özel dikim","تفصيل حسب المقاس","Пошив по меркам",2000,null],["Standesamtkleider","Civil wedding dresses","Nikâh elbiseleri","فساتين العقد المدني","Платья для ЗАГСа",399,null],["Abendmode Haute Couture","Evening haute couture","Abiye Haute Couture","سهرة هوت كوتور","Вечерние платья Haute Couture",699,1999],["Abendmode Main","Evening main collection","Abiye ana koleksiyon","سهرة المجموعة الأساسية","Вечерние платья, основная коллекция",199,null],["Schleier","Veils","Duvaklar","الطرحات","Фата",99,399],["Accessoires","Accessories","Aksesuarlar","الإكسسوارات","Аксессуары",39,299]];
-const G=[["suite-rosa","Rosa Suite"],["spiegel","Spiegel mit Blumenbogen"],["kleider","Brautkleider"],["love-bogen","Love-Suite"],["suite-gruen","Grüne Suite"],["lounge","Lounge und Bar"],["kollektion","Kollektion"],["brides-wand","Brides-Wand"]];
+const P=[["Brautkleider","Wedding dresses","Gelinlikler","فساتين الزفاف","Свадебные платья",1399,5999],["Prinzessinnenkleider","Princess dresses","Prenses gelinlikler","فساتين الأميرات","Платья принцессы",2499,5999],["Maßanfertigung","Made to measure","Kişiye özel dikim","تفصيل حسب المقاس","Пошив по меркам",2000,null],["Standesamtkleider","Civil wedding dresses","Nikâh elbiseleri","فساتين العقد المدني","Платья для ЗАГСа",399,null],["Schleier","Veils","Duvaklar","الطرحات","Фата",99,399],["Accessoires","Accessories","Aksesuarlar","الإكسسوارات","Аксессуары",39,299]];
+const G=[["suite-rosa","Rosa Suite"],["spiegel","Spiegel mit Blumenbogen"],["schuhe","Schuhe und Accessoires"],["love-bogen","Love-Suite"],["suite-gruen","Grüne Suite"],["lounge","Lounge und Bar"],["kollektion","Kollektion"],["brides-wand","Brides-Wand"]];
 const def={};document.querySelectorAll('[data-i]').forEach(e=>def[e.dataset.i]=e.textContent);T.de=Object.assign(def,T.de);
 let ot=1,L='de',sel=[2,2,0,5,0,2];
 const fmt=n=>n.toLocaleString(L==='ar'?'ar-u-nu-latn':L==='en'?'en-GB':L==='ru'?'ru-RU':'de-DE')+' €';
